@@ -1,0 +1,12 @@
+D:\Programmig Advice lessons\My Projects\Repeated Numbers Project\bin\Debug\Repeated Numbers Project.exe.config
+D:\Programmig Advice lessons\My Projects\Repeated Numbers Project\bin\Debug\Repeated Numbers Project.exe
+D:\Programmig Advice lessons\My Projects\Repeated Numbers Project\bin\Debug\Repeated Numbers Project.pdb
+D:\Programmig Advice lessons\My Projects\Repeated Numbers Project\bin\Debug\Guna.UI2.dll
+D:\Programmig Advice lessons\My Projects\Repeated Numbers Project\obj\Debug\Repeated Numbers Project.csproj.AssemblyReference.cache
+D:\Programmig Advice lessons\My Projects\Repeated Numbers Project\obj\Debug\Repeated_Numbers_Project.Form1.resources
+D:\Programmig Advice lessons\My Projects\Repeated Numbers Project\obj\Debug\Repeated_Numbers_Project.Properties.Resources.resources
+D:\Programmig Advice lessons\My Projects\Repeated Numbers Project\obj\Debug\Repeated Numbers Project.csproj.GenerateResource.cache
+D:\Programmig Advice lessons\My Projects\Repeated Numbers Project\obj\Debug\Repeated Numbers Project.csproj.CoreCompileInputs.cache
+D:\Programmig Advice lessons\My Projects\Repeated Numbers Project\obj\Debug\Repeated Numbers Project.csproj.CopyComplete
+D:\Programmig Advice lessons\My Projects\Repeated Numbers Project\obj\Debug\Repeated Numbers Project.exe
+D:\Programmig Advice lessons\My Projects\Repeated Numbers Project\obj\Debug\Repeated Numbers Project.pdb
